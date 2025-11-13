@@ -1,0 +1,82 @@
+#Custom key mappings
+unmapAll
+
+# --- General Commands & Help ---
+map ? showHelp
+# Relying on 'i' for Insert Mode (to avoid the <a-/> conflict)
+
+# --- Core Navigation (Vim/Nvim style) ---
+map j scrollDown
+map k scrollUp
+map h scrollLeft
+map l scrollRight
+map <c-d> scrollPageDown # Half a page down
+map <c-u> scrollPageUp   # Half a page up
+map gg scrollToTop       # Go to start of page/file
+map G scrollToBottom     # Go to end of page/file
+
+# --- Link & Find Commands ---
+map f LinkHints.activate
+map F LinkHints.activateOpenInNewTab
+map / enterFindMode
+
+# --- Tab & Window Manipulation ---
+map t createTab
+map x removeTab
+map X restoreTab
+map N nextTab
+map P previousTab
+
+# --- Vomnibar (General Search and Opening) ---
+map o Vomnibar.activate
+map O Vomnibar.activateInNewTab
+map T Vomnibar.activateTabSelection
+
+# --- Vomnibar (Specific Bookmark Search) ---
+map b Vomnibar.activateBookmarks
+map B Vomnibar.activateBookmarksInNewTab
+
+# --- Additional Vomnibar commands ---
+map U Vomnibar.activateEditUrl
+
+# --- History & Reload ---
+map H goBack
+map L goForward
+map r reload
+
+# --- Insert/Visual Mode ---
+map i enterInsertMode
+map v enterVisualMode
+
+
+# ====================================================
+# === EXTENDED FEATURES ==============================
+# ====================================================
+
+# --- Page Actions ---
+map zi zoomIn
+map zo zoomOut
+map zr zoomReset
+map yy copyCurrentUrl
+map yf LinkHints.activateCopyLinkUrl
+
+# --- Search & Navigation ---
+map gi focusInput
+
+
+#Custom search engines
+# General Web Search
+g: https://www.google.com/search?q=$s Google
+d: https://duckduckgo.com/?q=$s DuckDuckGo
+
+# Video & Entertainment
+y: https://www.youtube.com/results?search_query=$s YouTube
+tw: https://www.twitch.tv/search?term=$s Twitch
+
+# Reference & Development
+w: https://en.wikipedia.org/w/index.php?title=Special:Search&search=$s Wikipedia (en-US)
+gh: https://github.com/search?q=$s GitHub
+
+# E-commerce (Simplified for primary sites)
+az: https://www.amazon.com/s?k=$s Amazon
+
