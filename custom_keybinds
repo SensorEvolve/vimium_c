@@ -21,7 +21,7 @@ map F LinkHints.activateOpenInNewTab
 map / enterFindMode
 
 # --- Tab & Window Manipulation ---
-map t createTab
+map T createTab
 map x removeTab
 map X restoreTab
 map N nextTab
@@ -30,7 +30,7 @@ map P previousTab
 # --- Vomnibar (General Search and Opening) ---
 map o Vomnibar.activate
 map O Vomnibar.activateInNewTab
-map T Vomnibar.activateTabSelection
+map t Vomnibar.activateTabSelection
 
 # --- Vomnibar (Specific Bookmark Search) ---
 map b Vomnibar.activateBookmarks
